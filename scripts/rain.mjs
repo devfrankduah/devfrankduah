@@ -18,6 +18,8 @@ const GLYPHS = "{}()[]=>λ01;:<>/*+#".split("");
 const SANS = "Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif";
 const MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace";
 const round1 = (n) => Math.round(n * 10) / 10;
+// An SVG loaded as an image is parsed as strict XML, where a bare < breaks the whole file.
+const escapeXml = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 export function weeklyCounts(calendar) {
   const weeks = (calendar?.weeks ?? []).map((week) =>
@@ -41,7 +43,7 @@ export function drawRain(weeks, theme, { still = false } = {}) {
     let glyphs = "";
     for (let k = 0; k < length; k += 1) {
       const head = k === length - 1;
-      const glyph = GLYPHS[Math.floor(random() * GLYPHS.length)];
+      const glyph = escapeXml(GLYPHS[Math.floor(random() * GLYPHS.length)]);
       glyphs += `<text x="${x}" y="${k * 15}" fill="${head ? theme.accent : theme.fg}" opacity="${head ? 1 : round1(0.12 + 0.55 * (k / length))}">${glyph}</text>`;
     }
     const startY = round1(-length * 15 + random() * (H + length * 15));

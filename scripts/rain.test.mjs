@@ -42,3 +42,11 @@ test("the README keeps its markers, alt text on every image, and no dashes", () 
   assert.doesNotMatch(readme, /[–—]| - /);
   assert.doesNotMatch(readme, /Cleave|Winnow/);
 });
+
+test("every glyph is escaped, so the SVG is strict XML an image can load", () => {
+  for (const still of [false, true]) {
+    const svg = drawRain(year, THEMES.dark, { still });
+    assert.doesNotMatch(svg, /<(?!\/?(svg|title|style|rect|g|text)\b)/);
+    assert.doesNotMatch(svg, /&(?!(lt|gt|amp);)/);
+  }
+});
