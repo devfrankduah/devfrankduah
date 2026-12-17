@@ -2,7 +2,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/header-still-dark.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-still-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Frank Duah. I build LLM systems and test how far you can trust them. Behind it, a rain of code: one falling column per week of my public GitHub contributions over the last year, busier weeks falling faster.">
+  <img src="assets/header-light.svg" width="100%" alt="Frank Duah. I build LLM systems and test how far you can trust them. Behind it, a rain of commit hashes falls into my GitHub contribution graph: one column per week of the last year, busier weeks raining harder, each drop lighting its week as it lands.">
 </picture>
 
 # Frank Duah

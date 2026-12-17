@@ -1,7 +1,7 @@
 // Redraws the header from public data and fills the llm-exe count. Run by .github/workflows/header.yml
 // with the workflow's own token, which sees only what anyone visiting the profile sees.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { THEMES, drawRain, fillMergedPrs, weeklyCounts } from "./rain.mjs";
+import { THEMES, contributionGrid, drawRain, fillMergedPrs } from "./rain.mjs";
 
 const token = process.env.GITHUB_TOKEN;
 if (!token) throw new Error("GITHUB_TOKEN is not set");
@@ -16,10 +16,10 @@ async function github(path, init = {}) {
   return response.json();
 }
 
-const query = `query { user(login: "devfrankduah") { contributionsCollection { contributionCalendar { weeks { contributionDays { contributionCount } } } } } }`;
+const query = `query { user(login: "devfrankduah") { contributionsCollection { contributionCalendar { weeks { contributionDays { contributionCount weekday } } } } } }`;
 const answer = await github("/graphql", { method: "POST", body: JSON.stringify({ query }) });
 if (answer.errors) throw new Error(`the contributions query failed: ${answer.errors.map((e) => e.message).join("; ")}`);
-const weeks = weeklyCounts(answer.data.user.contributionsCollection.contributionCalendar);
+const weeks = contributionGrid(answer.data.user.contributionsCollection.contributionCalendar);
 
 mkdirSync("assets", { recursive: true });
 for (const [name, theme] of Object.entries(THEMES)) {
