@@ -25,9 +25,9 @@ I'm a Collaborator on [llm-exe](https://github.com/llm-exe/llm-exe), a provider-
 
 ## Built to understand them
 
-- **[Glassbox](https://github.com/devfrankduah/glassbox)**: a transformer in NumPy, GPT-2 and Llama style, its backward pass checked against numerical gradients to 1e-6. A 2-layer demo model's loss falls from 3.576 to 0.088 in about 15 seconds on one CPU core.
+- **[Glassbox](https://github.com/devfrankduah/glassbox)**: a transformer in NumPy, GPT-2 and Llama style, its backward pass checked against numerical gradients to 1e-6. A 2-layer demo model's loss falls from 3.576 to 0.088 in about five seconds on one laptop CPU core.
 - **[Forge](https://github.com/devfrankduah/forge)**: LoRA, DoRA and QLoRA written in NumPy. The base weights are never modified, which the tests check, so one base model can switch between adapters while it runs.
-- **[RL Trade Execution Engine](https://github.com/devfrankduah/ML-Latency-Aware-Execution-Engine)**: learned to split a large crypto order into smaller ones, and beat a standard schedule (TWAP) by 3.5 basis points on average across three assets, 10.2 on Bitcoin, on late-2024 data it never trained on. Replayed on 98 million trades, with 176 tests and 12 ablations.
+- **[RL Trade Execution Engine](https://github.com/devfrankduah/ML-Latency-Aware-Execution-Engine)**: learned to split a large crypto order into smaller ones, and beat a standard schedule (TWAP) by 3.5 basis points on average across three assets, 10.2 on Bitcoin, on late-2024 data it never trained on. Replayed on 98 million trades, with 176 tests.
 - **[Music Emotion Recognition](https://github.com/devfrankduah/music_mood_classification)**: RoBERTa fine-tuned to predict valence and arousal from lyrics, on the 2,568 lyrics of the MERGE dataset.
 
 ## Elsewhere
