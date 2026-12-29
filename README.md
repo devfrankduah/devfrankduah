@@ -23,7 +23,7 @@ MS in Artificial Intelligence at Northeastern (Khoury), 2025 to December 2027 (e
 
 ## Open source
 
-I'm a Collaborator on [llm-exe](https://github.com/llm-exe/llm-exe), a provider-agnostic TypeScript framework for building LLM applications, with more commits than anyone else on it and <!--merged-prs-->73<!--/merged-prs--> [merged pull requests](https://github.com/llm-exe/llm-exe/pulls?q=is%3Apr+author%3Adevfrankduah+is%3Amerged). I wrote its multimodal embedding input, shipped in v3.0.3, and the change that lets a tool hand Claude a picture, in v3.0.4. About 38 of the pull requests are release and CI work.
+I'm a Collaborator on [llm-exe](https://github.com/llm-exe/llm-exe), a provider-agnostic TypeScript framework for building LLM applications, with more commits than anyone else on it and <!--merged-prs-->90<!--/merged-prs--> [merged pull requests](https://github.com/llm-exe/llm-exe/pulls?q=is%3Apr+author%3Adevfrankduah+is%3Amerged). I wrote its multimodal embedding input, shipped in v3.0.3, and the change that lets a tool hand Claude a picture, in v3.0.4. About 38 of the pull requests are release and CI work.
 
 ## Built to understand them
 
