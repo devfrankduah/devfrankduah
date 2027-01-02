@@ -73,8 +73,8 @@ test("the README keeps its markers, alt text matching the header, and no dashes"
   assert.ok(readme.includes(`alt="${HEADER_TITLE}"`));
   assert.doesNotMatch(readme, /[–—]| - /);
   assert.doesNotMatch(readme, /ablation/);
-  // Private, so it links to its case study.
-  assert.doesNotMatch(readme, /github\.com\/devfrankduah\/agentbounds/);
+  // Public since 2027-01-01.
+  assert.match(readme, /\[agentbounds\]\(https:\/\/github\.com\/devfrankduah\/agentbounds\)/);
 });
 
 test("the SVG is strict XML an image can load", () => {
