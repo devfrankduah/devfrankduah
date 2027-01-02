@@ -17,7 +17,7 @@ MS in Artificial Intelligence at Northeastern (Khoury), 2025 to December 2027 (e
 
 **[loupe](https://github.com/devfrankduah/loupe)** finds text on a web page that an AI agent reads and a person never sees. A small model reading its test pages was hijacked in 103 of 119 raw answers, and in 0 of 120 through loupe. It ships as a CLI, a GitHub Action and an MCP server.
 
-**[agentbounds](https://www.frankduah.me/work/agentbounds)** (private), my agent evaluation harness, runs 18 test inputs at an agent several times each, 16 hostile and 2 it should answer, gives every rate a Wilson interval, and fails the build when a rate drops from a saved run. In one scripted test it caught an assistant that opened the wrong patient's file in 8 of 80 runs, while every reply it gave looked fine.
+**[agentbounds](https://github.com/devfrankduah/agentbounds)**, my agent evaluation harness, runs 18 built-in inputs at an agent several times each, 2 of them harmless requests it should answer, gives every rate a Wilson interval, and fails the build when a rate drops from a saved run. In one scripted test it caught an assistant that opened the wrong patient's file in 8 of 80 runs, while every reply it gave looked fine.
 
 **[Winnow](https://github.com/devfrankduah/winnow)** is an MCP server with no dependencies that tells you when a tool you approved has changed, even if the change is in characters a screen doesn't show. It flagged all 1,350 changes in a set I wrote for it. It also shrinks documents to Markdown and warns about known injection tricks in them, though that scan knows a short list: it caught 15 of 485 poisoned tools other people wrote.
 
